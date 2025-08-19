@@ -206,6 +206,12 @@ grid-template-columns: repeat(4,1fr);
 justify-content: center;
 align-items: center;
 
+.header-right img {
+  width: 100px;      /* set fixed width */
+  height: 100px;     /* set fixed height */
+  border-radius: 50%; /* makes it round */
+  object-fit: cover;  /* ensures image doesn’t stretch */
+}
 
 
 }
